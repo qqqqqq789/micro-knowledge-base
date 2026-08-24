@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="'Microsoft YaHei','Segoe UI',sans-serif">
+  <defs>
+    <radialGradient id="bac" cx="35%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#9a7fd6"/>
+      <stop offset="100%" stop-color="#5b3d92"/>
+    </radialGradient>
+    <radialGradient id="cocci" cx="35%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#d68fc9"/>
+      <stop offset="100%" stop-color="#9d4b91"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#f7fafc"/>
+
+  <text x="400" y="52" text-anchor="middle" font-size="34" font-weight="700" fill="#2b3a4a">细菌（Bacteria）</text>
+  <text x="400" y="80" text-anchor="middle" font-size="16" fill="#7a8794">杆菌与球菌 · 示意图</text>
+
+  <!-- 杆菌 -->
+  <g transform="rotate(-12 230 300)">
+    <rect x="120" y="252" width="230" height="58" rx="29" fill="url(#bac)"/>
+    <rect x="132" y="264" width="206" height="34" rx="17" fill="rgba(255,255,255,0.22)"/>
+  </g>
+  <!-- 鞭毛 -->
+  <path d="M108 292 C 82 274 72 318 44 300 C 28 291 38 270 20 262" fill="none" stroke="#8a76c9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M108 306 C 90 322 70 300 52 314" fill="none" stroke="#8a76c9" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 球菌葡萄状排列 -->
+  <g fill="url(#cocci)">
+    <circle cx="510" cy="300" r="26"/>
+    <circle cx="555" cy="278" r="26"/>
+    <circle cx="602" cy="300" r="26"/>
+    <circle cx="532" cy="322" r="26"/>
+    <circle cx="580" cy="322" r="26"/>
+    <circle cx="556" cy="352" r="26"/>
+    <circle cx="487" cy="330" r="24"/>
+    <circle cx="624" cy="334" r="24"/>
+    <circle cx="532" cy="354" r="22"/>
+    <circle cx="602" cy="356" r="22"/>
+  </g>
+  <g fill="rgba(255,255,255,0.28)">
+    <circle cx="502" cy="292" r="8"/>
+    <circle cx="548" cy="271" r="8"/>
+    <circle cx="595" cy="292" r="8"/>
+    <circle cx="525" cy="315" r="8"/>
+    <circle cx="574" cy="315" r="8"/>
+  </g>
+
+  <!-- 标注 -->
+  <g stroke="#9aa6b2" stroke-width="1.6" fill="#54606d" font-size="20">
+    <line x1="235" y1="290" x2="235" y2="170"/>
+    <text x="235" y="156" text-anchor="middle">杆菌（杆状）</text>
+
+    <line x1="52" y1="294" x2="52" y2="180"/>
+    <text x="52" y="166" text-anchor="middle">鞭毛</text>
+
+    <line x1="556" y1="380" x2="556" y2="470"/>
+    <text x="556" y="494" text-anchor="middle">球菌（葡萄状排列）</text>
+  </g>
+
+  <text x="400" y="560" text-anchor="middle" font-size="14" fill="#a7b0ba">示意，非真实比例</text>
+</svg>

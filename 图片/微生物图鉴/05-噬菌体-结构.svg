@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="'Microsoft YaHei','Segoe UI',sans-serif">
+  <defs>
+    <radialGradient id="head" cx="38%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#b59bd8"/>
+      <stop offset="100%" stop-color="#6f4da8"/>
+    </radialGradient>
+    <linearGradient id="sheath" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8fb0d6"/>
+      <stop offset="100%" stop-color="#5d7fa8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#f7fafc"/>
+
+  <text x="400" y="52" text-anchor="middle" font-size="34" font-weight="700" fill="#2b3a4a">噬菌体（Bacteriophage）</text>
+  <text x="400" y="80" text-anchor="middle" font-size="16" fill="#7a8794">结构示意图</text>
+
+  <!-- 头部（衣壳） -->
+  <polygon points="400,102 468,141 468,219 400,258 332,219 332,141" fill="url(#head)" stroke="#4f377f" stroke-width="3"/>
+  <polygon points="400,118 452,148 452,212 400,242 348,212 348,148" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="2"/>
+  <!-- 核酸 -->
+  <path d="M382 150 C 400 136 418 150 400 164 C 382 178 400 192 400 192 C 400 204 418 218 400 232" fill="none" stroke="#f4e6a8" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- 颈环 -->
+  <rect x="386" y="262" width="28" height="20" rx="5" fill="#5d4a8a" stroke="#463566" stroke-width="2"/>
+
+  <!-- 尾鞘 -->
+  <polygon points="390,282 410,282 405,428 395,428" fill="url(#sheath)" stroke="#48678c" stroke-width="2.5"/>
+  <g stroke="rgba(255,255,255,0.35)" stroke-width="2">
+    <line x1="393" y1="300" x2="407" y2="300"/>
+    <line x1="394" y1="330" x2="406" y2="330"/>
+    <line x1="395" y1="360" x2="405" y2="360"/>
+    <line x1="396" y1="390" x2="404" y2="390"/>
+  </g>
+
+  <!-- 基板 -->
+  <polygon points="382,428 418,428 410,452 390,452" fill="#8f7ab8" stroke="#6a5690" stroke-width="2.5"/>
+
+  <!-- 尾丝 -->
+  <g stroke="#6a5690" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M388 450 C 360 470 340 480 320 492"/>
+    <path d="M400 452 C 400 470 400 484 400 500"/>
+    <path d="M412 450 C 440 470 460 480 480 492"/>
+    <path d="M385 446 C 358 455 338 458 322 460"/>
+    <path d="M415 446 C 442 455 462 458 478 460"/>
+  </g>
+
+  <!-- 标注 -->
+  <g stroke="#9aa6b2" stroke-width="1.6" fill="#54606d" font-size="20">
+    <line x1="468" y1="170" x2="600" y2="120"/>
+    <text x="676" y="118" text-anchor="middle">衣壳（蛋白质）</text>
+
+    <line x1="352" y1="185" x2="250" y2="140"/>
+    <text x="182" y="136" text-anchor="middle">核酸（遗传物质）</text>
+
+    <line x1="410" y1="350" x2="590" y2="330"/>
+    <text x="676" y="330" text-anchor="middle">尾鞘</text>
+
+    <line x1="320" y1="492" x2="210" y2="520"/>
+    <text x="170" y="540" text-anchor="middle">尾丝</text>
+
+    <line x1="410" y1="452" x2="590" y2="470"/>
+    <text x="676" y="474" text-anchor="middle">基板</text>
+  </g>
+
+  <text x="400" y="575" text-anchor="middle" font-size="14" fill="#a7b0ba">示意，非真实比例</text>
+</svg>

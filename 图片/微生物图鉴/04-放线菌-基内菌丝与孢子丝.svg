@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="'Microsoft YaHei','Segoe UI',sans-serif">
+  <defs>
+    <radialGradient id="spore" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#c88fb8"/>
+      <stop offset="100%" stop-color="#8d4f7f"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#f7fafc"/>
+
+  <text x="400" y="52" text-anchor="middle" font-size="34" font-weight="700" fill="#2b3a4a">放线菌（Actinomyces）</text>
+  <text x="400" y="80" text-anchor="middle" font-size="16" fill="#7a8794">基内菌丝与孢子丝 · 示意图</text>
+
+  <!-- 基内菌丝（放射状细丝） -->
+  <g stroke="#a8c4e0" stroke-width="3.5" fill="none" stroke-linecap="round">
+    <path d="M400 520 C 340 500 260 470 170 455"/>
+    <path d="M400 520 C 460 500 540 470 630 455"/>
+    <path d="M400 520 C 350 510 280 495 200 492"/>
+    <path d="M400 520 C 450 510 520 495 600 492"/>
+    <path d="M400 520 C 360 505 310 480 250 470"/>
+    <path d="M400 520 C 440 505 490 480 550 470"/>
+    <path d="M400 520 L 400 478"/>
+  </g>
+
+  <!-- 气生菌丝 -->
+  <g stroke="#b7c6d6" stroke-width="4.5" fill="none" stroke-linecap="round">
+    <path d="M250 470 C 250 400 230 340 220 300"/>
+    <path d="M400 478 C 400 390 405 320 400 270"/>
+    <path d="M550 470 C 550 400 570 340 585 300"/>
+    <path d="M320 480 C 320 410 300 360 300 330"/>
+    <path d="M480 480 C 480 410 500 360 500 330"/>
+  </g>
+
+  <!-- 孢子丝（链状/卷曲孢子） -->
+  <g fill="url(#spore)" stroke="#7a4469" stroke-width="1.2">
+    <circle cx="220" cy="290" r="11"/><circle cx="228" cy="268" r="11"/><circle cx="234" cy="246" r="11"/><circle cx="238" cy="224" r="11"/>
+    <circle cx="400" cy="258" r="11"/><circle cx="400" cy="234" r="11"/><circle cx="400" cy="210" r="11"/><circle cx="400" cy="186" r="11"/>
+    <circle cx="585" cy="290" r="11"/><circle cx="577" cy="268" r="11"/><circle cx="571" cy="246" r="11"/><circle cx="567" cy="224" r="11"/>
+    <circle cx="300" cy="318" r="10"/><circle cx="292" cy="296" r="10"/><circle cx="286" cy="274" r="10"/>
+    <circle cx="500" cy="318" r="10"/><circle cx="508" cy="296" r="10"/><circle cx="514" cy="274" r="10"/>
+  </g>
+
+  <!-- 标注 -->
+  <g stroke="#9aa6b2" stroke-width="1.6" fill="#54606d" font-size="20">
+    <line x1="170" y1="455" x2="120" y2="505"/>
+    <text x="92" y="526" text-anchor="middle">基内菌丝</text>
+
+    <line x1="400" y1="440" x2="400" y2="470"/>
+    <text x="400" y="492" text-anchor="middle">气生菌丝</text>
+
+    <line x1="238" y1="224" x2="300" y2="180"/>
+    <text x="374" y="176" text-anchor="middle">孢子丝（孢子链）</text>
+  </g>
+
+  <text x="400" y="560" text-anchor="middle" font-size="14" fill="#a7b0ba">示意，非真实比例</text>
+</svg>

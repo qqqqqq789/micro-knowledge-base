@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="'Microsoft YaHei','Segoe UI',sans-serif">
+  <defs>
+    <radialGradient id="cell" cx="40%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#d9ecb8"/>
+      <stop offset="100%" stop-color="#a8c97c"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#f7fafc"/>
+
+  <text x="400" y="52" text-anchor="middle" font-size="34" font-weight="700" fill="#2b3a4a">原生动物：草履虫（Paramecium）</text>
+  <text x="400" y="80" text-anchor="middle" font-size="16" fill="#7a8794">结构示意图</text>
+
+  <!-- 纤毛 -->
+  <g stroke="#8aa4b8" stroke-width="2.5" stroke-linecap="round">
+    <line x1="590" y1="300" x2="608" y2="300"/>
+    <line x1="576" y1="340" x2="592" y2="347"/>
+    <line x1="534" y1="374" x2="547" y2="387"/>
+    <line x1="473" y1="397" x2="480" y2="414"/>
+    <line x1="400" y1="405" x2="400" y2="423"/>
+    <line x1="327" y1="397" x2="320" y2="414"/>
+    <line x1="266" y1="374" x2="253" y2="387"/>
+    <line x1="224" y1="340" x2="208" y2="347"/>
+    <line x1="210" y1="300" x2="192" y2="300"/>
+    <line x1="224" y1="260" x2="208" y2="253"/>
+    <line x1="266" y1="226" x2="253" y2="213"/>
+    <line x1="327" y1="203" x2="320" y2="186"/>
+    <line x1="400" y1="195" x2="400" y2="177"/>
+    <line x1="473" y1="203" x2="480" y2="186"/>
+    <line x1="534" y1="226" x2="547" y2="213"/>
+    <line x1="576" y1="260" x2="592" y2="253"/>
+  </g>
+
+  <!-- 细胞体 -->
+  <ellipse cx="400" cy="300" rx="190" ry="105" fill="url(#cell)" stroke="#7c9a55" stroke-width="3"/>
+
+  <!-- 口沟 -->
+  <path d="M578 232 C 530 262 500 300 478 336" fill="none" stroke="#6d8a4a" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- 伸缩泡 -->
+  <g>
+    <g transform="translate(282,226)">
+      <circle r="17" fill="#eef3d9" stroke="#7c9a55" stroke-width="2"/>
+      <g stroke="#7c9a55" stroke-width="1.6">
+        <line x1="-17" y1="0" x2="-34" y2="0"/><line x1="17" y1="0" x2="34" y2="0"/>
+        <line x1="0" y1="-17" x2="0" y2="-34"/><line x1="0" y1="17" x2="0" y2="34"/>
+        <line x1="-12" y1="-12" x2="-24" y2="-24"/><line x1="12" y1="12" x2="24" y2="24"/>
+      </g>
+    </g>
+    <g transform="translate(520,386)">
+      <circle r="17" fill="#eef3d9" stroke="#7c9a55" stroke-width="2"/>
+      <g stroke="#7c9a55" stroke-width="1.6">
+        <line x1="-17" y1="0" x2="-34" y2="0"/><line x1="17" y1="0" x2="34" y2="0"/>
+        <line x1="0" y1="-17" x2="0" y2="-34"/><line x1="0" y1="17" x2="0" y2="34"/>
+        <line x1="-12" y1="-12" x2="-24" y2="-24"/><line x1="12" y1="12" x2="24" y2="24"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 大核（肾形） -->
+  <path d="M420 290 C 452 286 470 300 468 320 C 466 342 446 352 422 350 C 400 348 388 330 392 314 C 396 300 406 292 420 290 Z" fill="#d98a5f" stroke="#b26a4a" stroke-width="2.5"/>
+  <!-- 小核 -->
+  <circle cx="392" cy="352" r="13" fill="#b26a4a" stroke="#8f513a" stroke-width="2"/>
+
+  <!-- 食物泡 -->
+  <g fill="#f4e8bd" stroke="#d0bd7a" stroke-width="1.5">
+    <circle cx="330" cy="285" r="10"/>
+    <circle cx="360" cy="250" r="9"/>
+    <circle cx="455" cy="260" r="9"/>
+    <circle cx="495" cy="320" r="10"/>
+    <circle cx="300" cy="335" r="9"/>
+  </g>
+
+  <!-- 标注 -->
+  <g stroke="#9aa6b2" stroke-width="1.6" fill="#54606d" font-size="20">
+    <line x1="608" y1="300" x2="676" y2="258"/>
+    <text x="734" y="254" text-anchor="middle">纤毛</text>
+
+    <line x1="468" y1="315" x2="610" y2="360"/>
+    <text x="664" y="374" text-anchor="middle">大核</text>
+
+    <line x1="392" y1="352" x2="360" y2="430"/>
+    <text x="330" y="452" text-anchor="middle">小核</text>
+
+    <line x1="282" y1="226" x2="180" y2="180"/>
+    <text x="104" y="174" text-anchor="middle">伸缩泡</text>
+
+    <line x1="545" y1="300" x2="610" y2="280"/>
+    <text x="690" y="278" text-anchor="middle">口沟</text>
+  </g>
+
+  <text x="400" y="560" text-anchor="middle" font-size="14" fill="#a7b0ba">示意，非真实比例</text>
+</svg>

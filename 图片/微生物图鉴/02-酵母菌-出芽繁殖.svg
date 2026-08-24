@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="'Microsoft YaHei','Segoe UI',sans-serif">
+  <defs>
+    <radialGradient id="yeast" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#f6dfad"/>
+      <stop offset="100%" stop-color="#d8aa5f"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#f7fafc"/>
+
+  <text x="400" y="52" text-anchor="middle" font-size="34" font-weight="700" fill="#2b3a4a">酵母菌（Yeast）</text>
+  <text x="400" y="80" text-anchor="middle" font-size="16" fill="#7a8794">出芽繁殖 · 示意图</text>
+
+  <!-- 母细胞 -->
+  <g>
+    <ellipse cx="250" cy="310" rx="105" ry="80" fill="url(#yeast)" stroke="#b98a3e" stroke-width="3"/>
+    <ellipse cx="250" cy="300" rx="24" ry="20" fill="#8a5a2b"/>
+    <ellipse cx="250" cy="372" rx="38" ry="30" fill="#f9eed0" stroke="#d8aa5f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- 芽体 -->
+  <g>
+    <ellipse cx="352" cy="252" rx="34" ry="27" fill="url(#yeast)" stroke="#b98a3e" stroke-width="2.5"/>
+    <ellipse cx="352" cy="248" rx="10" ry="9" fill="#8a5a2b"/>
+  </g>
+
+  <!-- 第二个细胞 -->
+  <g>
+    <ellipse cx="560" cy="380" rx="85" ry="66" fill="url(#yeast)" stroke="#b98a3e" stroke-width="3"/>
+    <ellipse cx="560" cy="372" rx="20" ry="17" fill="#8a5a2b"/>
+    <ellipse cx="640" cy="342" rx="27" ry="22" fill="url(#yeast)" stroke="#b98a3e" stroke-width="2.5"/>
+  </g>
+
+  <!-- 标注 -->
+  <g stroke="#9aa6b2" stroke-width="1.6" fill="#54606d" font-size="20">
+    <line x1="250" y1="228" x2="250" y2="150"/>
+    <text x="250" y="136" text-anchor="middle">细胞壁</text>
+
+    <line x1="222" y1="318" x2="140" y2="330"/>
+    <text x="88" y="338" text-anchor="middle">细胞核</text>
+
+    <line x1="250" y1="402" x2="250" y2="478"/>
+    <text x="250" y="502" text-anchor="middle">液泡</text>
+
+    <line x1="372" y1="252" x2="430" y2="180"/>
+    <text x="500" y="172" text-anchor="middle">芽体（子细胞）</text>
+  </g>
+
+  <text x="400" y="560" text-anchor="middle" font-size="14" fill="#a7b0ba">示意，非真实比例</text>
+</svg>
